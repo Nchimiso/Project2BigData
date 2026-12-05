@@ -65,7 +65,8 @@ Project2BigData/
 │
 ├── scripts/
 │   ├── prepLA.py
-│   └── diffcheck.py
+│   ├── diffcheck.py
+│   └── graphmaker.py
 │
 ├── third_party/
 │   └── LARGE/
@@ -83,7 +84,6 @@ Project2BigData/
 │   ├── la_mse_results.csv
 │   └── la_figure21_LA.png
 │
-├── graphmaker.py
 └── README.md
 ```
 
