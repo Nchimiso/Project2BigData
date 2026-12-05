@@ -2,14 +2,14 @@ from pathlib import Path
 import csv
 import numpy as np
 
-# Project folders
+# These are our project folders
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 WORK_DIR = PROJECT_ROOT / "work"
 
-# Exact reference output
+# this extractes the R-tree output from the work directory
 REFERENCE_FILE = WORK_DIR / "la_rtree.txt"
 
-# LARGE outputs for each epsilon
+# these are the various LARGE outputs for each epsilon
 LARGE_FILES = {
     0.05: WORK_DIR / "la_large_eps005.txt",
     0.10: WORK_DIR / "la_large_eps010.txt",
