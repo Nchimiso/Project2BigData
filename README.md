@@ -6,9 +6,9 @@ This project reproduces an experiment from the research paper on **LARGE**, a me
 
 The goal is to investigate the trade-off between visualization accuracy and execution time by comparing an exact R-tree method against LARGE's approximate visualization method.
 
-For this reproduction, we focus on Los Angeles bike-share trip data from 2023.
+For this reproduction, we focus on Los Angeles bike-share trip data from 2023 Q1-Q4. Link: https://bikeshare.metro.net/about/data/ 
 
-This project was recreated by Smitha and Nchimi with respect to referenced LLMs.
+This project was recreated by Smitha and Nchimi with assistance from LLMs (Claude).
 
 ## Dataset
 
